@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-15 09:11+0000\n"
-"PO-Revision-Date: 2026-11-23 17:18+0000\n"
+"PO-Revision-Date: 2026-12-03 15:56+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf/dnf-"
 "plugins-extras/lv/>\n"
@@ -17,20 +17,20 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: plugins/kickstart.py:57
 msgid "Install packages defined in a kickstart file on your system"
-msgstr "Instalēt sistēmā kickstart failā definētās pakotnes"
+msgstr "Instalēt sistēmā kickstart datnē definētās pakotnes"
 
 #: plugins/kickstart.py:62
 msgid "kickstart file"
-msgstr "kickstart fails"
+msgstr "kickstart datne"
 
 #: plugins/kickstart.py:80
 #, python-format
 msgid "file cannot be parsed: %s"
-msgstr "failu nevar parsēt: %s"
+msgstr "datni nevar parsēt: %s"
 
 #: plugins/rpm_conf.py:71
 #, python-brace-format
@@ -49,7 +49,7 @@ msgstr "ignorē sys.exit no rpmconf, jo trūkst mainīgā MERGE"
 
 #: plugins/rpm_conf.py:96
 msgid "ignoring sys.exit from rpmconf due to missing file"
-msgstr "ignorē sys.exit no rpmconf, jo trūkst faila"
+msgstr "ignorē sys.exit no rpmconf, jo trūkst datnes"
 
 #: plugins/showvars.py:46
 msgid "show all active dnf variables"
